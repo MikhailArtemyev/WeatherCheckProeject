@@ -1,6 +1,6 @@
 # Weather Forecast API
 
-> **Note: This was my first ever C# project and programming project overall** 
+> **Note: This was my first ever C# project and programming project overall. For privacy reasons, I reuploaded this project (originally created in June 2023)**
 
 A C# web application that scrapes weather data from the Met Office website for Bournemouth and provides it through a simple REST API. This project consists of a Selenium-based data scraper and an ASP.NET Core web API.
 
